@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة robit للغة APL
 
 مكتبة robit للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `robit`.
